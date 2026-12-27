@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>张掖中学 · 校园漫游</title><link rel="icon" href="./mark.svg">  <script type="module" crossorigin src="./assets/index-CLe-QHgA.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-CrSBw3fW.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BRjmOMjy.css">
+<script>
+if(!new URLSearchParams(location.search).has('model')){
+  window.archModel = () => {
+    const stream = new ReadableStream({
+      async start(controller) {
+        try {
+          const response = await fetch('./models/campus-4450ce67899a.bin', {signal:AbortSignal.timeout(180000)})
+          if(!response.ok) throw new Error('HTTP '+response.status)
+          const reader = response.body.pipeThrough(new DecompressionStream('gzip')).getReader()
+          while(true){
+            const {value,done} = await reader.read()
+            if(done) break
+            controller.enqueue(value)
+          }
+          controller.close()
+        }catch(error){controller.error(new Error('models/campus-4450ce67899a.bin · '+error.message))}
+      }
+    })
+    return new Response(stream,{headers:{'content-length':'75455248'}})
+  }
+}
+</script></head>
+<body><canvas id="scene" tabindex="0"></canvas>
+<section id="home">
+<header><img src="./mark.svg" alt=""><div>河西纪行<small>HEXI JOURNAL</small></div></header>
+<main>
+<div class="eyebrow"><i></i> 甘肃 · 张掖 <i></i></div>
+<h1>张掖中学</h1>
+<div id="subtitle">校 园 漫 游</div>
+<p id="desc">走过书院与钟亭，收集三枚校园印记。</p>
+<div id="loading"><progress max="1" value="0"></progress><div><span id="status">正在准备校园</span><span id="percent">0%</span></div></div>
+<div id="actions" hidden><button class="primary" id="enter"><svg viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" fill="currentColor" stroke="none"/></svg>进入校园</button>
+<button id="tour"><svg viewBox="0 0 24 24"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3ZM8 2v17M16 5v17"/></svg>鸟瞰探索</button></div>
+</main>
+<footer><span>ZHANGYE &nbsp; / &nbsp; GANSU</span><b></b> 滨河新区校区 </footer>
+</section>
+<div id="meter">FPS —　△ —</div>
+<div id="hud" hidden><div id="quest"></div><div id="dot"></div><div id="hint" hidden></div><div id="way"><b id="arrow">↑</b><span id="distance"></span></div><div id="controls"></div></div>
+<div id="overlay" hidden><article id="panel"></article></div>
+<div id="toast" hidden></div><div id="error" hidden></div></body></html>
+
+
