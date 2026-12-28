@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>张掖中学 · 校园漫游</title><link rel="icon" href="./mark.svg">  <script type="module" crossorigin src="./assets/index-CZg-nq2b.js"></script>
+<title>张掖中学 · 校园漫游</title><link rel="icon" href="./mark.svg">  <script type="module" crossorigin src="./assets/index-CjtsClqC.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-CrSBw3fW.js">
   <link rel="stylesheet" crossorigin href="./assets/index-xxRj3K0x.css">
 <script>
@@ -9,7 +9,7 @@ if(!new URLSearchParams(location.search).has('model')){
     const stream = new ReadableStream({
       async start(controller) {
         try {
-          const response = await fetch('./models/campus-4450ce67899a.bin', {signal:AbortSignal.timeout(180000)})
+          const response = await fetch('./models/campus-e3c1561d73df.bin', {signal:AbortSignal.timeout(180000)})
           if(!response.ok) throw new Error('HTTP '+response.status)
           const reader = response.body.pipeThrough(new DecompressionStream('gzip')).getReader()
           while(true){
@@ -18,10 +18,10 @@ if(!new URLSearchParams(location.search).has('model')){
             controller.enqueue(value)
           }
           controller.close()
-        }catch(error){controller.error(new Error('models/campus-4450ce67899a.bin · '+error.message))}
+        }catch(error){controller.error(new Error('models/campus-e3c1561d73df.bin · '+error.message))}
       }
     })
-    return new Response(stream,{headers:{'content-length':'75455248'}})
+    return new Response(stream,{headers:{'content-length':'76567712'}})
   }
 }
 </script></head>
