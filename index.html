@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>张掖中学 · 校园漫游</title><link rel="icon" href="./mark.svg">  <script type="module" crossorigin src="./assets/index-CLe-QHgA.js"></script>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>张掖中学 · 校园漫游</title><link rel="icon" href="./mark.svg">  <script type="module" crossorigin src="./assets/index-CZg-nq2b.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-CrSBw3fW.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BRjmOMjy.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-xxRj3K0x.css">
 <script>
 if(!new URLSearchParams(location.search).has('model')){
   window.archModel = () => {
@@ -40,8 +40,14 @@ if(!new URLSearchParams(location.search).has('model')){
 <footer><span>ZHANGYE &nbsp; / &nbsp; GANSU</span><b></b> 滨河新区校区 </footer>
 </section>
 <div id="meter">FPS —　△ —</div>
-<div id="hud" hidden><div id="quest"></div><div id="dot"></div><div id="hint" hidden></div><div id="way"><b id="arrow">↑</b><span id="distance"></span></div><div id="controls"></div></div>
+<div id="hud" hidden><div id="mobile">
+<nav><button id="openMap">地图</button><button id="switchView">鸟瞰</button><button id="pauseGame" aria-label="暂停"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></button></nav>
+<div id="touchPlay">
+<div id="pad" aria-label="移动摇杆"><i id="stick"></i></div>
+<button id="jump"><svg viewBox="0 0 24 24"><path d="M5 11 12 4 19 11M12 4v14M5 21h14"/></svg>跳跃</button>
+<button id="use"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>互动</button>
+</div></div><div id="quest"></div><div id="dot"></div><div id="hint" hidden></div><div id="way"><b id="arrow">↑</b><span id="distance"></span></div><div id="controls"></div></div>
 <div id="overlay" hidden><article id="panel"></article></div>
-<div id="toast" hidden></div><div id="error" hidden></div></body></html>
+<div id="toast" hidden></div><div id="error" hidden></div></body></html>
 
 
