@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>张掖中学 · 校园漫游</title><link rel="icon" href="./mark.svg">  <script type="module" crossorigin src="./assets/index-CjtsClqC.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-CrSBw3fW.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-xxRj3K0x.css">
+<title>张掖中学 · 校园漫游</title><link rel="icon" href="./mark.svg">  <script type="module" crossorigin src="./assets/index-GIGjGYPZ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-BVZ1-M7N.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DfiuuqsS.css">
 <script>
 if(!new URLSearchParams(location.search).has('model')){
   window.archModel = () => {
@@ -32,9 +32,9 @@ if(!new URLSearchParams(location.search).has('model')){
 <div class="eyebrow"><i></i> 甘肃 · 张掖 <i></i></div>
 <h1>张掖中学</h1>
 <div id="subtitle">校 园 漫 游</div>
-<p id="desc">走过书院与钟亭，收集三枚校园印记。</p>
+<p id="desc">骑车去食堂，赴一场钟亭日落。</p>
 <div id="loading"><progress max="1" value="0"></progress><div><span id="status">正在准备校园</span><span id="percent">0%</span></div></div>
-<div id="actions" hidden><button class="primary" id="enter"><svg viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" fill="currentColor" stroke="none"/></svg>进入校园</button>
+<div id="actions" hidden><button class="primary" id="life" hidden>校园生活</button><button id="enter"><svg viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" fill="currentColor" stroke="none"/></svg>印记漫游</button>
 <button id="tour"><svg viewBox="0 0 24 24"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3ZM8 2v17M16 5v17"/></svg>鸟瞰探索</button></div>
 </main>
 <footer><span>ZHANGYE &nbsp; / &nbsp; GANSU</span><b></b> 滨河新区校区 </footer>
@@ -46,8 +46,9 @@ if(!new URLSearchParams(location.search).has('model')){
 <div id="pad" aria-label="移动摇杆"><i id="stick"></i></div>
 <button id="jump"><svg viewBox="0 0 24 24"><path d="M5 11 12 4 19 11M12 4v14M5 21h14"/></svg>跳跃</button>
 <button id="use"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>互动</button>
-</div></div><div id="quest"></div><div id="dot"></div><div id="hint" hidden></div><div id="way"><b id="arrow">↑</b><span id="distance"></span></div><div id="controls"></div></div>
-<div id="overlay" hidden><article id="panel"></article></div>
-<div id="toast" hidden></div><div id="error" hidden></div></body></html>
+</div></div><div id="daily" hidden><div id="tools"><button id="journal">手账</button><button id="cameraBtn">摄影</button></div><canvas id="radar" width="180" height="180"></canvas>
+<div id="drawer" hidden><strong>今日计划</strong><div id="tasks"></div><p>背包与徽章</p><div id="bag"></div><p>天色与时间</p><select class="hours" aria-label="时刻"><option disabled selected>时刻</option><option value="390">清晨</option><option value="720">正午</option><option value="1090">日落</option><option value="1140">蓝调</option><option value="1300">夜晚</option></select><select id="weather"><option value="sunny">晴</option><option value="cloudy">阴</option><option value="rain">雨</option></select><select id="pace"><option value="0">暂停</option><option value="1" selected>1×</option><option value="10">10×</option><option value="60">60×</option></select><p>黄点为目标，蓝点为自行车。M 打开地图，拖动转向，E 互动。</p><button id="park">进入游乐场</button><button id="recall">叫回自行车</button></div><div id="goal"></div><div id="wallet"><span id="balance"></span><button id="save">保存</button><button id="wipe">重置</button></div></div><div id="quest"></div><div id="dot"></div><div id="hint" hidden></div><div id="way"><b id="arrow">↑</b><span id="distance"></span></div><div id="controls"></div></div>
+<div id="parkBar" hidden><span>积木广场 · 点选建筑</span><button id="scatter">全部拆散</button><button id="rebuild">一键重建</button><button id="exitPark">回校园</button></div><div id="photoBar" hidden><button id="backLife">退出</button><select class="hours" aria-label="时刻"><option disabled selected>时刻</option><option value="390">清晨</option><option value="720">正午</option><option value="1090">日落</option><option value="1140">蓝调</option><option value="1300">夜晚</option></select><label>视角<input id="zoom" type="range" min="18" max="94" value="60"></label><label>焦点<input id="focusDist" type="range" min="1" max="100" value="10"></label><label>景深<input id="depth" type="range" min="0" max="5" value="0"></label><button data-flight="KeyW">前进</button><button data-flight="KeyS">后退</button><button data-flight="Space">升</button><button data-flight="KeyQ">降</button><button id="capture">保存 PNG</button></div><div id="overlay" hidden><article id="panel"></article></div>
+<div id="toast" hidden></div><div id="error" hidden></div></body></html>
 
 
